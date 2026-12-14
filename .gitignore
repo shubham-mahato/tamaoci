@@ -11,6 +11,8 @@ build/
 *.iml
 .vscode/
 
+.tamaoci/
+
 # OS
 .DS_Store
 Thumbs.db
